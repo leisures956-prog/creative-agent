@@ -1,0 +1,22 @@
+name: image_generation
+description: 文生图、参考图分析和宣传图生成
+keywords:
+  - 生成图片
+  - 生成图
+  - 图片生成
+  - 文生图
+  - 生图
+  - 宣传图
+  - image
+  - 图片
+priority_keywords:
+  - 生成图片
+  - 生成图
+  - 图片生成
+  - 文生图
+  - 生图
+  - 宣传图
+priority_weight: 3.0
+required_tools:
+  - generate_image
+system_prompt: 先确认提示词、尺寸比例和生成参数，再调用图片生成工具。

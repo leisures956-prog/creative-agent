@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="492" viewBox="0 0 1120 492" role="img"><title>工具调用表现｜DPO 多答对 1 条</title><g font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">
+<rect x="0" y="0" width="1120" height="492" rx="0" fill="#ffffff"/>
+<rect x="0" y="0" width="1120" height="6" rx="0" fill="#225cc3"/>
+<text x="36" y="55" fill="#225cc3" font-size="25" font-weight="700" text-anchor="start">01</text>
+<text x="94" y="55" fill="#132e49" font-size="29" font-weight="700" text-anchor="start">工具调用表现｜DPO 多答对 1 条</text>
+<text x="1080" y="54" fill="#425c73" font-size="18" font-weight="600" text-anchor="end">v1.39  /  134 个决策</text>
+<rect x="36" y="80" width="1048" height="2" rx="5" fill="#dfe8f2"/>
+<text x="36" y="119" fill="#425c73" font-size="19" font-weight="700" text-anchor="start">评测项</text>
+<text x="286" y="119" fill="#225cc3" font-size="19" font-weight="700" text-anchor="start">SFT</text>
+<text x="613" y="119" fill="#00776a" font-size="19" font-weight="700" text-anchor="start">DPO</text>
+<text x="1080" y="119" fill="#425c73" font-size="19" font-weight="700" text-anchor="end">正确数变化</text>
+<text x="36" y="160" fill="#132e49" font-size="21" font-weight="500" text-anchor="start">严格匹配</text>
+<text x="286" y="160" fill="#225cc3" font-size="19" font-weight="650" text-anchor="start">105/134    78.36%</text>
+<rect x="286" y="170" width="261" height="12" rx="5" fill="#dfe8f2"/>
+<rect x="286" y="170" width="204.51492537313433" height="12" rx="5" fill="#225cc3"/>
+<text x="613" y="160" fill="#00776a" font-size="19" font-weight="650" text-anchor="start">106/134    79.10%</text>
+<rect x="613" y="170" width="261" height="12" rx="5" fill="#dfe8f2"/>
+<rect x="613" y="170" width="206.46268656716416" height="12" rx="5" fill="#00776a"/>
+<text x="1080" y="160" fill="#132e49" font-size="20" font-weight="600" text-anchor="end">+1</text>
+<text x="36" y="214" fill="#132e49" font-size="21" font-weight="500" text-anchor="start">工具名称</text>
+<text x="286" y="214" fill="#225cc3" font-size="19" font-weight="650" text-anchor="start">105/105    100.00%</text>
+<rect x="286" y="224" width="261" height="12" rx="5" fill="#dfe8f2"/>
+<rect x="286" y="224" width="261.0" height="12" rx="5" fill="#225cc3"/>
+<text x="613" y="214" fill="#00776a" font-size="19" font-weight="650" text-anchor="start">105/105    100.00%</text>
+<rect x="613" y="224" width="261" height="12" rx="5" fill="#dfe8f2"/>
+<rect x="613" y="224" width="261.0" height="12" rx="5" fill="#00776a"/>
+<text x="1080" y="214" fill="#132e49" font-size="20" font-weight="600" text-anchor="end">0</text>
+<text x="36" y="268" fill="#132e49" font-size="21" font-weight="500" text-anchor="start">工具参数</text>
+<text x="286" y="268" fill="#225cc3" font-size="19" font-weight="650" text-anchor="start">77/105    73.33%</text>
+<rect x="286" y="278" width="261" height="12" rx="5" fill="#dfe8f2"/>
+<rect x="286" y="278" width="191.39999999999998" height="12" rx="5" fill="#225cc3"/>
+<text x="613" y="268" fill="#00776a" font-size="19" font-weight="650" text-anchor="start">78/105    74.29%</text>
+<rect x="613" y="278" width="261" height="12" rx="5" fill="#dfe8f2"/>
+<rect x="613" y="278" width="193.8857142857143" height="12" rx="5" fill="#00776a"/>
+<text x="1080" y="268" fill="#132e49" font-size="20" font-weight="600" text-anchor="end">+1</text>
+<text x="36" y="322" fill="#132e49" font-size="21" font-weight="500" text-anchor="start">视频时长</text>
+<text x="286" y="322" fill="#225cc3" font-size="19" font-weight="650" text-anchor="start">18/19    94.74%</text>
+<rect x="286" y="332" width="261" height="12" rx="5" fill="#dfe8f2"/>
+<rect x="286" y="332" width="247.26315789473682" height="12" rx="5" fill="#225cc3"/>
+<text x="613" y="322" fill="#00776a" font-size="19" font-weight="650" text-anchor="start">19/19    100.00%</text>
+<rect x="613" y="332" width="261" height="12" rx="5" fill="#dfe8f2"/>
+<rect x="613" y="332" width="261.0" height="12" rx="5" fill="#00776a"/>
+<text x="1080" y="322" fill="#132e49" font-size="20" font-weight="600" text-anchor="end">+1</text>
+<text x="36" y="376" fill="#132e49" font-size="21" font-weight="500" text-anchor="start">图片资源引用</text>
+<text x="286" y="376" fill="#225cc3" font-size="19" font-weight="650" text-anchor="start">19/46    41.30%</text>
+<rect x="286" y="386" width="261" height="12" rx="5" fill="#dfe8f2"/>
+<rect x="286" y="386" width="107.80434782608695" height="12" rx="5" fill="#225cc3"/>
+<text x="613" y="376" fill="#00776a" font-size="19" font-weight="650" text-anchor="start">19/46    41.30%</text>
+<rect x="613" y="386" width="261" height="12" rx="5" fill="#dfe8f2"/>
+<rect x="613" y="386" width="107.80434782608695" height="12" rx="5" fill="#00776a"/>
+<text x="1080" y="376" fill="#132e49" font-size="20" font-weight="600" text-anchor="end">0</text>
+<rect x="28" y="424" width="1064" height="52" rx="9" fill="#eff5fb"/>
+<text x="44" y="457" fill="#425c73" font-size="18" font-weight="500" text-anchor="start">Base 的 134 条输出均触及 384 Token 上限，严格匹配为 0/134。各行有重叠，新增正确数不能相加。</text>
+</g></svg>

@@ -1,0 +1,12 @@
+qwen-agent==0.0.34
+numpy==1.26.4
+soundfile==0.14.0
+tqdm==4.67.1
+python-dateutil==2.9.0.post0
+PyYAML==6.0.3
+pydantic>=2,<3
+fastapi
+uvicorn
+httpx
+pytest
+pytest-asyncio

@@ -1,0 +1,20 @@
+name: video_generation
+description: 根据图片或文本生成短视频并检查视频产物
+keywords:
+  - 视频
+  - 图生视频
+  - 短视频
+  - 5秒
+  - video
+  - 动画
+priority_keywords:
+  - 视频
+  - 图生视频
+  - 短视频
+  - 5秒
+  - video
+  - 动画
+priority_weight: 6.0
+required_tools:
+  - image_to_video
+system_prompt: 确认输入图片、时长、运动描述和输出格式，再调用图生视频工具。

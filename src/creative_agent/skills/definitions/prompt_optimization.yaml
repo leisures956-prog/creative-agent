@@ -1,0 +1,20 @@
+name: prompt_optimization
+description: 将自然语言创作需求改写为结构化、可执行的生成提示词
+keywords:
+  - 提示词
+  - prompt
+  - 改写
+  - 优化提示
+  - prompt优化
+  - 生成指令
+priority_keywords:
+  - 提示词
+  - prompt
+  - 改写
+  - 优化提示
+  - prompt优化
+  - 生成指令
+priority_weight: 6.0
+required_tools:
+  - optimize_prompt
+system_prompt: 输出主体、环境、风格、构图、光线、颜色和负面约束等结构化字段。

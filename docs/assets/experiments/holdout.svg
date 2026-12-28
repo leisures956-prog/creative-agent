@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="492" viewBox="0 0 1120 492" role="img"><title>GRPO 回归｜自由生成结果保持不变</title><g font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">
+<rect x="0" y="0" width="1120" height="492" rx="0" fill="#ffffff"/>
+<rect x="0" y="0" width="1120" height="6" rx="0" fill="#225cc3"/>
+<text x="36" y="55" fill="#225cc3" font-size="25" font-weight="700" text-anchor="start">04</text>
+<text x="94" y="55" fill="#132e49" font-size="29" font-weight="700" text-anchor="start">GRPO 回归｜自由生成结果保持不变</text>
+<text x="1080" y="54" fill="#425c73" font-size="18" font-weight="600" text-anchor="end">v1.43  /  同轮评测</text>
+<rect x="36" y="80" width="1048" height="2" rx="5" fill="#dfe8f2"/>
+<text x="36" y="119" fill="#425c73" font-size="19" font-weight="700" text-anchor="start">评测项</text>
+<text x="286" y="119" fill="#225cc3" font-size="19" font-weight="700" text-anchor="start">DPO</text>
+<text x="613" y="119" fill="#00776a" font-size="19" font-weight="700" text-anchor="start">DPO + GRPO</text>
+<text x="1080" y="119" fill="#425c73" font-size="19" font-weight="700" text-anchor="end">纠正 / 退步</text>
+<text x="36" y="160" fill="#132e49" font-size="21" font-weight="500" text-anchor="start">留出集 · 原序菜单</text>
+<text x="286" y="160" fill="#225cc3" font-size="19" font-weight="650" text-anchor="start">12/42    28.57%</text>
+<rect x="286" y="170" width="261" height="12" rx="5" fill="#dfe8f2"/>
+<rect x="286" y="170" width="74.57142857142857" height="12" rx="5" fill="#225cc3"/>
+<text x="613" y="160" fill="#00776a" font-size="19" font-weight="650" text-anchor="start">13/42    30.95%</text>
+<rect x="613" y="170" width="261" height="12" rx="5" fill="#dfe8f2"/>
+<rect x="613" y="170" width="80.78571428571429" height="12" rx="5" fill="#00776a"/>
+<text x="1080" y="160" fill="#132e49" font-size="20" font-weight="600" text-anchor="end">1 / 0</text>
+<text x="36" y="228" fill="#132e49" font-size="21" font-weight="500" text-anchor="start">留出集 · 换序菜单</text>
+<text x="286" y="228" fill="#225cc3" font-size="19" font-weight="650" text-anchor="start">11/42    26.19%</text>
+<rect x="286" y="238" width="261" height="12" rx="5" fill="#dfe8f2"/>
+<rect x="286" y="238" width="68.35714285714286" height="12" rx="5" fill="#225cc3"/>
+<text x="613" y="228" fill="#00776a" font-size="19" font-weight="650" text-anchor="start">11/42    26.19%</text>
+<rect x="613" y="238" width="261" height="12" rx="5" fill="#dfe8f2"/>
+<rect x="613" y="238" width="68.35714285714286" height="12" rx="5" fill="#00776a"/>
+<text x="1080" y="228" fill="#132e49" font-size="20" font-weight="600" text-anchor="end">1 / 1</text>
+<text x="36" y="296" fill="#132e49" font-size="21" font-weight="500" text-anchor="start">留出集 · 自由生成</text>
+<text x="286" y="296" fill="#225cc3" font-size="19" font-weight="650" text-anchor="start">17/42    40.48%</text>
+<rect x="286" y="306" width="261" height="12" rx="5" fill="#dfe8f2"/>
+<rect x="286" y="306" width="105.64285714285714" height="12" rx="5" fill="#225cc3"/>
+<text x="613" y="296" fill="#00776a" font-size="19" font-weight="650" text-anchor="start">17/42    40.48%</text>
+<rect x="613" y="306" width="261" height="12" rx="5" fill="#dfe8f2"/>
+<rect x="613" y="306" width="105.64285714285714" height="12" rx="5" fill="#00776a"/>
+<text x="1080" y="296" fill="#132e49" font-size="20" font-weight="600" text-anchor="end">0 / 0</text>
+<text x="36" y="364" fill="#132e49" font-size="21" font-weight="500" text-anchor="start">旧任务 · 严格匹配</text>
+<text x="286" y="364" fill="#225cc3" font-size="19" font-weight="650" text-anchor="start">105/134    78.36%</text>
+<rect x="286" y="374" width="261" height="12" rx="5" fill="#dfe8f2"/>
+<rect x="286" y="374" width="204.51492537313433" height="12" rx="5" fill="#225cc3"/>
+<text x="613" y="364" fill="#00776a" font-size="19" font-weight="650" text-anchor="start">105/134    78.36%</text>
+<rect x="613" y="374" width="261" height="12" rx="5" fill="#dfe8f2"/>
+<rect x="613" y="374" width="204.51492537313433" height="12" rx="5" fill="#00776a"/>
+<text x="1080" y="364" fill="#132e49" font-size="20" font-weight="600" text-anchor="end">1 / 1</text>
+<rect x="28" y="424" width="1064" height="52" rx="9" fill="#eff5fb"/>
+<text x="44" y="457" fill="#425c73" font-size="18" font-weight="500" text-anchor="start">前三行复用同一批 42 个请求。两种菜单下，两模型的反事实成对全对均为 0/21。旧任务采用本轮 DPO 基线。</text>
+</g></svg>

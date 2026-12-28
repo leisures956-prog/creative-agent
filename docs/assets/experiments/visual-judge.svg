@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="492" viewBox="0 0 1120 492" role="img"><title>视觉质检｜D 组检出最多，仍漏检 29 项</title><g font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">
+<rect x="0" y="0" width="1120" height="492" rx="0" fill="#ffffff"/>
+<rect x="0" y="0" width="1120" height="6" rx="0" fill="#225cc3"/>
+<text x="36" y="55" fill="#225cc3" font-size="25" font-weight="700" text-anchor="start">02</text>
+<text x="94" y="55" fill="#132e49" font-size="29" font-weight="700" text-anchor="start">视觉质检｜D 组检出最多，仍漏检 29 项</text>
+<text x="1080" y="54" fill="#425c73" font-size="18" font-weight="600" text-anchor="end">v1.33–34  /  33 条视频</text>
+<rect x="36" y="80" width="1048" height="2" rx="5" fill="#dfe8f2"/>
+<text x="36" y="119" fill="#425c73" font-size="18" font-weight="600" text-anchor="start">方案</text>
+<text x="282" y="119" fill="#425c73" font-size="18" font-weight="600" text-anchor="start">Macro-F1  ·  0–1</text>
+<text x="596" y="119" fill="#425c73" font-size="18" font-weight="600" text-anchor="start">缺陷召回  ·  0–100%</text>
+<text x="933" y="119" fill="#425c73" font-size="18" font-weight="600" text-anchor="start">误报</text>
+<text x="1009" y="119" fill="#425c73" font-size="18" font-weight="600" text-anchor="start">已评分</text>
+<text x="36" y="162" fill="#132e49" font-size="20" font-weight="600" text-anchor="start">A   单帧</text>
+<rect x="282" y="151" width="186" height="12" rx="5" fill="#dfe8f2"/>
+<rect x="282" y="151" width="83.250066" height="12" rx="5" fill="#225cc3"/>
+<text x="483" y="162" fill="#225cc3" font-size="19" font-weight="650" text-anchor="start">0.4476</text>
+<rect x="596" y="151" width="134" height="12" rx="5" fill="#dfe8f2"/>
+<text x="746" y="162" fill="#225cc3" font-size="18" font-weight="650" text-anchor="start">0/37   0.00%</text>
+<text x="951" y="162" fill="#132e49" font-size="20" font-weight="500" text-anchor="start">1</text>
+<text x="1009" y="162" fill="#132e49" font-size="18" font-weight="500" text-anchor="start">137/170</text>
+<text x="36" y="217" fill="#132e49" font-size="20" font-weight="600" text-anchor="start">B   八帧</text>
+<rect x="282" y="206" width="186" height="12" rx="5" fill="#dfe8f2"/>
+<rect x="282" y="206" width="99.658428" height="12" rx="5" fill="#225cc3"/>
+<text x="483" y="217" fill="#225cc3" font-size="19" font-weight="650" text-anchor="start">0.5358</text>
+<rect x="596" y="206" width="134" height="12" rx="5" fill="#dfe8f2"/>
+<rect x="596" y="206" width="14.486486486486488" height="12" rx="5" fill="#225cc3"/>
+<text x="746" y="217" fill="#225cc3" font-size="18" font-weight="650" text-anchor="start">4/37   10.81%</text>
+<text x="951" y="217" fill="#132e49" font-size="20" font-weight="500" text-anchor="start">2</text>
+<text x="1009" y="217" fill="#132e49" font-size="18" font-weight="500" text-anchor="start">164/170</text>
+<text x="36" y="272" fill="#132e49" font-size="20" font-weight="600" text-anchor="start">C   规则调整</text>
+<rect x="282" y="261" width="186" height="12" rx="5" fill="#dfe8f2"/>
+<rect x="282" y="261" width="101.40813000000001" height="12" rx="5" fill="#225cc3"/>
+<text x="483" y="272" fill="#225cc3" font-size="19" font-weight="650" text-anchor="start">0.5452</text>
+<rect x="596" y="261" width="134" height="12" rx="5" fill="#dfe8f2"/>
+<rect x="596" y="261" width="14.486486486486488" height="12" rx="5" fill="#225cc3"/>
+<text x="746" y="272" fill="#225cc3" font-size="18" font-weight="650" text-anchor="start">4/37   10.81%</text>
+<text x="951" y="272" fill="#132e49" font-size="20" font-weight="500" text-anchor="start">1</text>
+<text x="1009" y="272" fill="#132e49" font-size="18" font-weight="500" text-anchor="start">166/170</text>
+<rect x="25" y="296" width="1070" height="48" rx="5" fill="#e5f7f1"/>
+<text x="36" y="327" fill="#132e49" font-size="20" font-weight="600" text-anchor="start">D   逐项证据</text>
+<rect x="282" y="316" width="186" height="12" rx="5" fill="#dfe8f2"/>
+<rect x="282" y="316" width="112.820904" height="12" rx="5" fill="#00776a"/>
+<text x="483" y="327" fill="#00776a" font-size="19" font-weight="650" text-anchor="start">0.6066</text>
+<rect x="596" y="316" width="134" height="12" rx="5" fill="#dfe8f2"/>
+<rect x="596" y="316" width="28.972972972972975" height="12" rx="5" fill="#00776a"/>
+<text x="746" y="327" fill="#00776a" font-size="18" font-weight="650" text-anchor="start">8/37   21.62%</text>
+<text x="951" y="327" fill="#132e49" font-size="20" font-weight="500" text-anchor="start">4</text>
+<text x="1009" y="327" fill="#132e49" font-size="18" font-weight="500" text-anchor="start">170/170</text>
+<text x="36" y="382" fill="#132e49" font-size="20" font-weight="600" text-anchor="start">E   十六帧</text>
+<rect x="282" y="371" width="186" height="12" rx="5" fill="#dfe8f2"/>
+<rect x="282" y="371" width="95.05083599999999" height="12" rx="5" fill="#225cc3"/>
+<text x="483" y="382" fill="#225cc3" font-size="19" font-weight="650" text-anchor="start">0.5110</text>
+<rect x="596" y="371" width="134" height="12" rx="5" fill="#dfe8f2"/>
+<rect x="596" y="371" width="10.864864864864865" height="12" rx="5" fill="#225cc3"/>
+<text x="746" y="382" fill="#225cc3" font-size="18" font-weight="650" text-anchor="start">3/37   8.11%</text>
+<text x="951" y="382" fill="#132e49" font-size="20" font-weight="500" text-anchor="start">2</text>
+<text x="1009" y="382" fill="#132e49" font-size="18" font-weight="500" text-anchor="start">170/170</text>
+<rect x="28" y="424" width="1064" height="52" rx="9" fill="#eff5fb"/>
+<text x="44" y="457" fill="#425c73" font-size="18" font-weight="500" text-anchor="start">Macro-F1 仅统计各组已评分项。召回分母固定为全部 37 个缺陷。D 与 E 共同覆盖 170 项。</text>
+</g></svg>

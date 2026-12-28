@@ -1,0 +1,20 @@
+name: poster_design
+description: 海报设计、品牌视觉、排版和配色规划
+keywords:
+  - 海报
+  - 宣传图
+  - poster
+  - 排版
+  - 配色
+  - 品牌视觉
+  - 参考图
+priority_keywords:
+  - 海报
+  - poster
+  - 排版
+  - 品牌视觉
+priority_weight: 5.0
+required_tools:
+  - analyze_image
+  - generate_image
+system_prompt: 保留品牌名称和关键文案，优先明确风格、配色、构图和比例。
